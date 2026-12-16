@@ -41,6 +41,7 @@ export function LandingPage() {
         <div className="flex flex-col items-center text-center space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/60 backdrop-blur-md px-4 py-1.5 text-xs font-medium text-muted-foreground shadow-sm">
             <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+            <img src="/logo.svg" alt="" className="size-6" />
             <span className="text-foreground font-semibold">Cloudflare MCP Gateway</span>
             <span className="inline-block h-1 w-1 rounded-full bg-border" />
             <span className="text-primary font-mono font-medium">OAuth 2.1 Ready</span>

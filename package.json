@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/make-favicon.mjs --check && astro build",
     "deploy": "astro build && wrangler deploy -c ./wrangler.jsonc dist/server/entry.mjs --assets dist/client",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src/",
